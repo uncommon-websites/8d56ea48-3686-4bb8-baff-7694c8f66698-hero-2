@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company | Immersive Digital Experiences</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="m-0 p-0 w-full overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="relative flex items-center w-full h-20 px-8 bg-white z-50">
+        <!-- Left Links -->
+        <div class="flex items-center gap-8 text-[15px] font-medium text-[#475569] tracking-tight">
+            <a href="#" class="hover:text-[#3b82f6] transition-colors text-[#475569]">AI Solutions</a>
+            <a href="#" class="hover:text-[#3b82f6] transition-colors text-[#475569]">Digital Experience</a>
+            <a href="#" class="hover:text-[#3b82f6] transition-colors text-[#475569]">Portfolio</a>
+            <a href="#" class="hover:text-[#3b82f6] transition-colors text-[#475569]">Company</a>
+        </div>
+
+        <!-- Centered Logo -->
+        <div class="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+            <img src="https://placehold.co/120x30/ffffff/000000?text=Company&font=montserrat" alt="Company Logo" class="h-6 object-contain block mix-blend-multiply">
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative w-full h-[calc(100vh-80px)] min-h-[600px] bg-black">
+        <!-- Background Image -->
+        <img src="https://placehold.co/1920x1080/1a1a1a/444444?text=Immersive+Experience+Background" 
+             alt="Digital Experience Background" 
+             class="absolute inset-0 w-full h-full object-cover opacity-90">
+        
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 flex flex-col items-center justify-center h-full w-full px-4">
+            <h1 class="text-white text-5xl md:text-7xl lg:text-[5.25rem] leading-[1.1] font-normal text-center tracking-tight antialiased drop-shadow-lg">
+                Engineering Immersive<br>Digital Experiences
+            </h1>
+            <p class="mt-6 text-xl md:text-2xl text-white/90 max-w-2xl text-center font-light">
+                From brand campaigns to full-stack AI implementation, Company transforms complex ideas into high-performance products.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                <a href="#" class="px-8 py-4 bg-[#3b82f6] text-white rounded-md font-medium text-lg hover:brightness-110 transition-all">
+                    Get Started
+                </a>
+                <a href="#" class="px-8 py-4 border border-white text-white rounded-md font-medium text-lg hover:bg-white hover:text-black transition-all">
+                    Book Demo
+                </a>
+            </div>
+        </div>
+    </header>
+
+</body>
+</html>
